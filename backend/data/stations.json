@@ -1,0 +1,706 @@
+{
+  "Adenauerplatz": {
+    "lat": 52.49972222,
+    "lon": 13.30722222
+  },
+  "Afrikanische Straße": {
+    "lat": 52.56002778,
+    "lon": 13.33463333
+  },
+  "Alexanderplatz": {
+    "lat": 52.52138889,
+    "lon": 13.41194444
+  },
+  "Alt-Mariendorf": {
+    "lat": 52.4391,
+    "lon": 13.3877
+  },
+  "Alt-Tegel": {
+    "lat": 52.58944,
+    "lon": 13.28389
+  },
+  "Alt-Tempelhof": {
+    "lat": 52.46595278,
+    "lon": 13.38589722
+  },
+  "Altstadt Spandau": {
+    "lat": 52.53888889,
+    "lon": 13.20638889
+  },
+  "Amrumer Straße": {
+    "lat": 52.5425,
+    "lon": 13.35027778
+  },
+  "Augsburger Straße": {
+    "lat": 52.499444,
+    "lon": 13.343056
+  },
+  "Bayerischer Platz": {
+    "lat": 52.48833333,
+    "lon": 13.34027778
+  },
+  "Berliner Straße": {
+    "lat": 52.48722222,
+    "lon": 13.33083333
+  },
+  "Bernauer Straße": {
+    "lat": 52.5375,
+    "lon": 13.39666667
+  },
+  "Biesdorf-Süd": {
+    "lat": 52.4997,
+    "lon": 13.5465
+  },
+  "Birkenstraße": {
+    "lat": 52.53222222,
+    "lon": 13.34138889
+  },
+  "Bismarckstraße": {
+    "lat": 52.51138889,
+    "lon": 13.305
+  },
+  "Blaschkoallee": {
+    "lat": 52.45194444,
+    "lon": 13.44944444
+  },
+  "Blissestraße": {
+    "lat": 52.48666667,
+    "lon": 13.32194444
+  },
+  "Boddinstraße": {
+    "lat": 52.48,
+    "lon": 13.42527778
+  },
+  "Borsigwerke": {
+    "lat": 52.5819,
+    "lon": 13.2907
+  },
+  "Brandenburger Tor": {
+    "lat": 52.5163,
+    "lon": 13.3777
+  },
+  "Breitenbachplatz": {
+    "lat": 52.46638889,
+    "lon": 13.30805556
+  },
+  "Britz-Süd": {
+    "lat": 52.43777778,
+    "lon": 13.44805556
+  },
+  "Bülowstraße": {
+    "lat": 52.49755278,
+    "lon": 13.36341944
+  },
+  "Bundesplatz": {
+    "lat": 52.47808056,
+    "lon": 13.32851944
+  },
+  "Bundestag": {
+    "lat": 52.52001389,
+    "lon": 13.37300556
+  },
+  "Cottbusser Platz": {
+    "lat": 52.5339,
+    "lon": 13.5964
+  },
+  "Dahlem-Dorf": {
+    "lat": 52.45694444,
+    "lon": 13.28944444
+  },
+  "Deutsche Oper": {
+    "lat": 52.51194444,
+    "lon": 13.31055556
+  },
+  "Eberswalder Straße": {
+    "lat": 52.54166667,
+    "lon": 13.41222222
+  },
+  "Eisenacher Straße": {
+    "lat": 52.48944444,
+    "lon": 13.35027778
+  },
+  "Elsterwerdaer Platz": {
+    "lat": 52.505,
+    "lon": 13.56056
+  },
+  "Ernst-Reuter-Platz": {
+    "lat": 52.51194444,
+    "lon": 13.32222222
+  },
+  "Fehrbelliner Platz": {
+    "lat": 52.49027778,
+    "lon": 13.31444444
+  },
+  "Frankfurter Allee": {
+    "lat": 52.51416667,
+    "lon": 13.47472222
+  },
+  "Frankfurter Tor": {
+    "lat": 52.51583333,
+    "lon": 13.45416667
+  },
+  "Franz-Neumann-Platz": {
+    "lat": 52.5667,
+    "lon": 13.3769
+  },
+  "Französische Straße": {
+    "lat": 52.51472222,
+    "lon": 13.38916667
+  },
+  "Friedrich-Wilhelm-Platz": {
+    "lat": 52.4713689,
+    "lon": 13.3255939
+  },
+  "Friedrichsfelde": {
+    "lat": 52.50611111,
+    "lon": 13.51277778
+  },
+  "Friedrichstraße": {
+    "lat": 52.5203,
+    "lon": 13.3864
+  },
+  "Gesundbrunnen": {
+    "lat": 52.54861111,
+    "lon": 13.38944444
+  },
+  "Gleisdreieck": {
+    "lat": 52.49833333,
+    "lon": 13.37527778
+  },
+  "Gneisenaustraße": {
+    "lat": 52.49138889,
+    "lon": 13.39555556
+  },
+  "Görlitzer Bahnhof": {
+    "lat": 52.4992,
+    "lon": 13.428
+  },
+  "Grenzallee": {
+    "lat": 52.46333333,
+    "lon": 13.44388889
+  },
+  "Güntzelstraße": {
+    "lat": 52.49194,
+    "lon": 13.33083
+  },
+  "Halemweg": {
+    "lat": 52.53666667,
+    "lon": 13.28638889
+  },
+  "Hallesches Tor": {
+    "lat": 52.49777778,
+    "lon": 13.39111111
+  },
+  "Hansaplatz": {
+    "lat": 52.51777778,
+    "lon": 13.34222222
+  },
+  "Haselhorst": {
+    "lat": 52.53888889,
+    "lon": 13.23277778
+  },
+  "Hauptbahnhof": {
+    "lat": 52.525278,
+    "lon": 13.369444
+  },
+  "Hausvogteiplatz": {
+    "lat": 52.51305556,
+    "lon": 13.39666667
+  },
+  "Heidelberger Platz": {
+    "lat": 52.47998611,
+    "lon": 13.31192778
+  },
+  "Heinrich-Heine-Straße": {
+    "lat": 52.51083333,
+    "lon": 13.41638889
+  },
+  "Hellersdorf": {
+    "lat": 52.53667,
+    "lon": 13.60639
+  },
+  "Hermannplatz": {
+    "lat": 52.48638889,
+    "lon": 13.42444444
+  },
+  "Hermannstraße": {
+    "lat": 52.467,
+    "lon": 13.431
+  },
+  "Hohenzollernplatz": {
+    "lat": 52.49388889,
+    "lon": 13.325
+  },
+  "Holzhauser Straße": {
+    "lat": 52.57583333,
+    "lon": 13.29611111
+  },
+  "Hönow": {
+    "lat": 52.5383,
+    "lon": 13.6339
+  },
+  "Innsbrucker Platz": {
+    "lat": 52.4786,
+    "lon": 13.3439
+  },
+  "Jakob-Kaiser-Platz": {
+    "lat": 52.53444444,
+    "lon": 13.29361111
+  },
+  "Jannowitzbrücke": {
+    "lat": 52.515656,
+    "lon": 13.418185
+  },
+  "Johannisthaler Chaussee": {
+    "lat": 52.42916667,
+    "lon": 13.45333333
+  },
+  "Jungfernheide": {
+    "lat": 52.53096389,
+    "lon": 13.30014167
+  },
+  "Kaiserdamm": {
+    "lat": 52.51,
+    "lon": 13.2822
+  },
+  "Kaiserin-Augusta-Straße": {
+    "lat": 52.46015278,
+    "lon": 13.38457778
+  },
+  "Karl-Bonhoeffer-Nervenklinik": {
+    "lat": 52.578,
+    "lon": 13.329
+  },
+  "Karl-Marx-Straße": {
+    "lat": 52.47611111,
+    "lon": 13.43916667
+  },
+  "Kaulsdorf-Nord": {
+    "lat": 52.521,
+    "lon": 13.589
+  },
+  "Kleistpark": {
+    "lat": 52.49055556,
+    "lon": 13.36027778
+  },
+  "Klosterstraße": {
+    "lat": 52.51611111,
+    "lon": 13.41222222
+  },
+  "Kochstraße/Checkpoint Charlie": {
+    "lat": 52.5075,
+    "lon": 13.3907
+  },
+  "Konstanzer Straße": {
+    "lat": 52.49416667,
+    "lon": 13.30972222
+  },
+  "Kottbusser Tor": {
+    "lat": 52.49916667,
+    "lon": 13.41805556
+  },
+  "Krumme Lanke": {
+    "lat": 52.44333333,
+    "lon": 13.24138889
+  },
+  "Kurfürstendamm": {
+    "lat": 52.50416667,
+    "lon": 13.33277778
+  },
+  "Kurfürstenstraße": {
+    "lat": 52.5,
+    "lon": 13.36194444
+  },
+  "Kurt-Schumacher-Platz": {
+    "lat": 52.56355556,
+    "lon": 13.32657222
+  },
+  "Leinestraße": {
+    "lat": 52.47277778,
+    "lon": 13.42833333
+  },
+  "Leopoldplatz": {
+    "lat": 52.5465,
+    "lon": 13.3591
+  },
+  "Lichtenberg": {
+    "lat": 52.5106,
+    "lon": 13.4964
+  },
+  "Lindauer Allee": {
+    "lat": 52.5753,
+    "lon": 13.3392
+  },
+  "Lipschitzallee": {
+    "lat": 52.42472222,
+    "lon": 13.46277778
+  },
+  "Louis-Lewin-Straße": {
+    "lat": 52.53889,
+    "lon": 13.61833
+  },
+  "Magdalenenstraße": {
+    "lat": 52.5125,
+    "lon": 13.48638889
+  },
+  "Märkisches Museum": {
+    "lat": 52.51194444,
+    "lon": 13.40888889
+  },
+  "Mehringdamm": {
+    "lat": 52.49388889,
+    "lon": 13.38833333
+  },
+  "Mendelssohn-Bartholdy-Park": {
+    "lat": 52.50389,
+    "lon": 13.375
+  },
+  "Mierendorffplatz": {
+    "lat": 52.52638889,
+    "lon": 13.305
+  },
+  "Möckernbrücke": {
+    "lat": 52.49916667,
+    "lon": 13.38277778
+  },
+  "Mohrenstraße": {
+    "lat": 52.51167,
+    "lon": 13.38472
+  },
+  "Moritzplatz": {
+    "lat": 52.503889,
+    "lon": 13.410833
+  },
+  "Museumsinsel": {
+    "lat": 52.519,
+    "lon": 13.3992
+  },
+  "Naturkundemuseum": {
+    "lat": 52.53111111,
+    "lon": 13.3825
+  },
+  "Nauener Platz": {
+    "lat": 52.550556,
+    "lon": 13.366389
+  },
+  "Neu-Westend": {
+    "lat": 52.51555556,
+    "lon": 13.26111111
+  },
+  "Neue Grottkauer Straße": {
+    "lat": 52.52383124,
+    "lon": 13.58766432
+  },
+  "Neukölln": {
+    "lat": 52.46916667,
+    "lon": 13.44166667
+  },
+  "Nollendorfplatz": {
+    "lat": 52.49916667,
+    "lon": 13.35388889
+  },
+  "Olympia-Stadion": {
+    "lat": 52.51722222,
+    "lon": 13.25
+  },
+  "Onkel Toms Hütte": {
+    "lat": 52.45027778,
+    "lon": 13.25333333
+  },
+  "Oranienburger Tor": {
+    "lat": 52.52488611,
+    "lon": 13.38747778
+  },
+  "Oskar-Helene-Heim": {
+    "lat": 52.45027778,
+    "lon": 13.26972222
+  },
+  "Osloer Straße": {
+    "lat": 52.55694,
+    "lon": 13.37361
+  },
+  "Otisstraße": {
+    "lat": 52.57111111,
+    "lon": 13.30277778
+  },
+  "Pankow": {
+    "lat": 52.567,
+    "lon": 13.4122
+  },
+  "Pankstraße": {
+    "lat": 52.55222,
+    "lon": 13.38167
+  },
+  "Paracelsus-Bad": {
+    "lat": 52.57416667,
+    "lon": 13.34916667
+  },
+  "Paradestraße": {
+    "lat": 52.47805556,
+    "lon": 13.38611111
+  },
+  "Parchimer Allee": {
+    "lat": 52.44472222,
+    "lon": 13.44944444
+  },
+  "Paulsternstraße": {
+    "lat": 52.53805556,
+    "lon": 13.24777778
+  },
+  "Platz der Luftbrücke": {
+    "lat": 52.48555556,
+    "lon": 13.38583333
+  },
+  "Podbielskiallee": {
+    "lat": 52.46444444,
+    "lon": 13.29638889
+  },
+  "Potsdamer Platz": {
+    "lat": 52.5094,
+    "lon": 13.3758
+  },
+  "Prinzenstraße": {
+    "lat": 52.49833333,
+    "lon": 13.40611111
+  },
+  "Rathaus Neukölln": {
+    "lat": 52.48166667,
+    "lon": 13.43416667
+  },
+  "Rathaus Reinickendorf": {
+    "lat": 52.5882,
+    "lon": 13.3257
+  },
+  "Rathaus Schöneberg": {
+    "lat": 52.48311667,
+    "lon": 13.34193056
+  },
+  "Rathaus Spandau": {
+    "lat": 52.535,
+    "lon": 13.20027778
+  },
+  "Rathaus Steglitz": {
+    "lat": 52.4562,
+    "lon": 13.3216
+  },
+  "Rehberge": {
+    "lat": 52.5567,
+    "lon": 13.3412
+  },
+  "Reinickendorfer Straße": {
+    "lat": 52.53991111,
+    "lon": 13.37037778
+  },
+  "Residenzstraße": {
+    "lat": 52.57111111,
+    "lon": 13.36055556
+  },
+  "Richard-Wagner-Platz": {
+    "lat": 52.5175,
+    "lon": 13.30638889
+  },
+  "Rohrdamm": {
+    "lat": 52.53722222,
+    "lon": 13.2625
+  },
+  "Rosa-Luxemburg-Platz": {
+    "lat": 52.52833333,
+    "lon": 13.41027778
+  },
+  "Rosenthaler Platz": {
+    "lat": 52.53,
+    "lon": 13.40111111
+  },
+  "Rotes Rathaus": {
+    "lat": 52.5186,
+    "lon": 13.4083
+  },
+  "Rüdesheimer Platz": {
+    "lat": 52.4733707,
+    "lon": 13.3144059
+  },
+  "Rudow": {
+    "lat": 52.41583333,
+    "lon": 13.49611111
+  },
+  "Ruhleben": {
+    "lat": 52.52555556,
+    "lon": 13.24138889
+  },
+  "Samariterstraße": {
+    "lat": 52.51472222,
+    "lon": 13.46444444
+  },
+  "Scharnweberstraße": {
+    "lat": 52.56694444,
+    "lon": 13.31277778
+  },
+  "Schillingstraße": {
+    "lat": 52.52027778,
+    "lon": 13.42166667
+  },
+  "Schlesisches Tor": {
+    "lat": 52.50083333,
+    "lon": 13.44166667
+  },
+  "Schloßstraße": {
+    "lat": 52.46083,
+    "lon": 13.32444
+  },
+  "Schönhauser Allee": {
+    "lat": 52.548,
+    "lon": 13.4145
+  },
+  "Schönleinstraße": {
+    "lat": 52.49305556,
+    "lon": 13.42194444
+  },
+  "Schwartzkopffstraße": {
+    "lat": 52.53527778,
+    "lon": 13.37722222
+  },
+  "Seestraße": {
+    "lat": 52.55056,
+    "lon": 13.35194
+  },
+  "Senefelderplatz": {
+    "lat": 52.5325,
+    "lon": 13.4125
+  },
+  "Siemensdamm": {
+    "lat": 52.53666667,
+    "lon": 13.27305556
+  },
+  "Sophie-Charlotte-Platz": {
+    "lat": 52.51083333,
+    "lon": 13.29666667
+  },
+  "Spichernstraße": {
+    "lat": 52.49638889,
+    "lon": 13.33055556
+  },
+  "Spittelmarkt": {
+    "lat": 52.51111111,
+    "lon": 13.40361111
+  },
+  "Stadtmitte": {
+    "lat": 52.5122,
+    "lon": 13.3894
+  },
+  "Strausberger Platz": {
+    "lat": 52.51805556,
+    "lon": 13.43083333
+  },
+  "Südstern": {
+    "lat": 52.48944444,
+    "lon": 13.40777778
+  },
+  "Tempelhof": {
+    "lat": 52.4708,
+    "lon": 13.3854
+  },
+  "Theodor-Heuss-Platz": {
+    "lat": 52.50972222,
+    "lon": 13.27305556
+  },
+  "Thielplatz": {
+    "lat": 52.4541,
+    "lon": 13.2904
+  },
+  "Tierpark": {
+    "lat": 52.4964,
+    "lon": 13.5233
+  },
+  "Turmstraße": {
+    "lat": 52.52585,
+    "lon": 13.34135278
+  },
+  "Uhlandstraße": {
+    "lat": 52.5025,
+    "lon": 13.32555556
+  },
+  "Ullsteinstraße": {
+    "lat": 52.453775,
+    "lon": 13.38430278
+  },
+  "Unter den Linden": {
+    "lat": 52.5169,
+    "lon": 13.3893
+  },
+  "Viktoria-Luise-Platz": {
+    "lat": 52.49616111,
+    "lon": 13.34270278
+  },
+  "Vinetastraße": {
+    "lat": 52.55916667,
+    "lon": 13.41333333
+  },
+  "Voltastraße": {
+    "lat": 52.54277778,
+    "lon": 13.3925
+  },
+  "Walter-Schreiber-Platz": {
+    "lat": 52.4650796,
+    "lon": 13.3258186
+  },
+  "Warschauer Straße": {
+    "lat": 52.50508333,
+    "lon": 13.44904722
+  },
+  "Weberwiese": {
+    "lat": 52.51679444,
+    "lon": 13.44499167
+  },
+  "Wedding": {
+    "lat": 52.5425,
+    "lon": 13.3661
+  },
+  "Weinmeisterstraße": {
+    "lat": 52.52583333,
+    "lon": 13.40388889
+  },
+  "Westhafen": {
+    "lat": 52.536,
+    "lon": 13.344
+  },
+  "Westphalweg": {
+    "lat": 52.446,
+    "lon": 13.386
+  },
+  "Wilmersdorfer Straße": {
+    "lat": 52.50666667,
+    "lon": 13.30666667
+  },
+  "Wittenau": {
+    "lat": 52.595606,
+    "lon": 13.334715
+  },
+  "Wittenbergplatz": {
+    "lat": 52.50194444,
+    "lon": 13.34305556
+  },
+  "Wuhletal": {
+    "lat": 52.5136,
+    "lon": 13.5771
+  },
+  "Wutzkyallee": {
+    "lat": 52.42333333,
+    "lon": 13.475
+  },
+  "Yorckstraße": {
+    "lat": 52.49305556,
+    "lon": 13.36972222
+  },
+  "Zitadelle": {
+    "lat": 52.53777778,
+    "lon": 13.21777778
+  },
+  "Zoologischer Garten": {
+    "lat": 52.5075,
+    "lon": 13.3321
+  },
+  "Zwickauer Damm": {
+    "lat": 52.42333333,
+    "lon": 13.48388889
+  }
+}

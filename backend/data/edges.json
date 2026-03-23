@@ -1,0 +1,730 @@
+{
+  "Uhlandstraße": [
+    "Kurfürstendamm"
+  ],
+  "Kurfürstendamm": [
+    "Uhlandstraße",
+    "Wittenbergplatz",
+    "Spichernstraße",
+    "Zoologischer Garten"
+  ],
+  "Wittenbergplatz": [
+    "Kurfürstendamm",
+    "Nollendorfplatz",
+    "Zoologischer Garten",
+    "Augsburger Straße"
+  ],
+  "Nollendorfplatz": [
+    "Wittenbergplatz",
+    "Kurfürstenstraße",
+    "Bülowstraße",
+    "Viktoria-Luise-Platz"
+  ],
+  "Kurfürstenstraße": [
+    "Nollendorfplatz",
+    "Gleisdreieck"
+  ],
+  "Gleisdreieck": [
+    "Kurfürstenstraße",
+    "Möckernbrücke",
+    "Mendelssohn-Bartholdy-Park",
+    "Bülowstraße",
+    "Hauptbahnhof"
+  ],
+  "Möckernbrücke": [
+    "Gleisdreieck",
+    "Hallesches Tor",
+    "Yorckstraße",
+    "Mehringdamm"
+  ],
+  "Hallesches Tor": [
+    "Möckernbrücke",
+    "Prinzenstraße",
+    "Kochstraße/Checkpoint Charlie",
+    "Mehringdamm"
+  ],
+  "Prinzenstraße": [
+    "Hallesches Tor",
+    "Kottbusser Tor"
+  ],
+  "Kottbusser Tor": [
+    "Prinzenstraße",
+    "Görlitzer Bahnhof",
+    "Moritzplatz",
+    "Schönleinstraße"
+  ],
+  "Görlitzer Bahnhof": [
+    "Kottbusser Tor",
+    "Schlesisches Tor"
+  ],
+  "Schlesisches Tor": [
+    "Görlitzer Bahnhof",
+    "Warschauer Straße"
+  ],
+  "Warschauer Straße": [
+    "Schlesisches Tor"
+  ],
+  "Pankow": [
+    "Vinetastraße"
+  ],
+  "Vinetastraße": [
+    "Pankow",
+    "Schönhauser Allee"
+  ],
+  "Schönhauser Allee": [
+    "Vinetastraße",
+    "Eberswalder Straße"
+  ],
+  "Eberswalder Straße": [
+    "Schönhauser Allee",
+    "Senefelderplatz"
+  ],
+  "Senefelderplatz": [
+    "Eberswalder Straße",
+    "Rosa-Luxemburg-Platz"
+  ],
+  "Rosa-Luxemburg-Platz": [
+    "Senefelderplatz",
+    "Alexanderplatz"
+  ],
+  "Alexanderplatz": [
+    "Rosa-Luxemburg-Platz",
+    "Klosterstraße",
+    "Rotes Rathaus",
+    "Schillingstraße",
+    "Weinmeisterstraße",
+    "Jannowitzbrücke"
+  ],
+  "Klosterstraße": [
+    "Alexanderplatz",
+    "Märkisches Museum"
+  ],
+  "Märkisches Museum": [
+    "Klosterstraße",
+    "Spittelmarkt"
+  ],
+  "Spittelmarkt": [
+    "Märkisches Museum",
+    "Hausvogteiplatz"
+  ],
+  "Hausvogteiplatz": [
+    "Spittelmarkt",
+    "Stadtmitte"
+  ],
+  "Stadtmitte": [
+    "Hausvogteiplatz",
+    "Mohrenstraße",
+    "Unter den Linden",
+    "Kochstraße/Checkpoint Charlie"
+  ],
+  "Mohrenstraße": [
+    "Stadtmitte",
+    "Potsdamer Platz"
+  ],
+  "Potsdamer Platz": [
+    "Mohrenstraße",
+    "Mendelssohn-Bartholdy-Park"
+  ],
+  "Mendelssohn-Bartholdy-Park": [
+    "Potsdamer Platz",
+    "Gleisdreieck"
+  ],
+  "Bülowstraße": [
+    "Gleisdreieck",
+    "Nollendorfplatz"
+  ],
+  "Zoologischer Garten": [
+    "Wittenbergplatz",
+    "Ernst-Reuter-Platz",
+    "Kurfürstendamm",
+    "Hansaplatz"
+  ],
+  "Ernst-Reuter-Platz": [
+    "Zoologischer Garten",
+    "Deutsche Oper"
+  ],
+  "Deutsche Oper": [
+    "Ernst-Reuter-Platz",
+    "Bismarckstraße"
+  ],
+  "Bismarckstraße": [
+    "Deutsche Oper",
+    "Sophie-Charlotte-Platz",
+    "Richard-Wagner-Platz",
+    "Wilmersdorfer Straße"
+  ],
+  "Sophie-Charlotte-Platz": [
+    "Bismarckstraße",
+    "Kaiserdamm"
+  ],
+  "Kaiserdamm": [
+    "Sophie-Charlotte-Platz",
+    "Theodor-Heuss-Platz"
+  ],
+  "Theodor-Heuss-Platz": [
+    "Kaiserdamm",
+    "Neu-Westend"
+  ],
+  "Neu-Westend": [
+    "Theodor-Heuss-Platz",
+    "Olympia-Stadion"
+  ],
+  "Olympia-Stadion": [
+    "Neu-Westend",
+    "Ruhleben"
+  ],
+  "Ruhleben": [
+    "Olympia-Stadion"
+  ],
+  "Augsburger Straße": [
+    "Wittenbergplatz",
+    "Spichernstraße"
+  ],
+  "Spichernstraße": [
+    "Augsburger Straße",
+    "Hohenzollernplatz",
+    "Güntzelstraße",
+    "Kurfürstendamm"
+  ],
+  "Hohenzollernplatz": [
+    "Spichernstraße",
+    "Fehrbelliner Platz"
+  ],
+  "Fehrbelliner Platz": [
+    "Hohenzollernplatz",
+    "Heidelberger Platz",
+    "Konstanzer Straße",
+    "Blissestraße"
+  ],
+  "Heidelberger Platz": [
+    "Fehrbelliner Platz",
+    "Rüdesheimer Platz"
+  ],
+  "Rüdesheimer Platz": [
+    "Heidelberger Platz",
+    "Breitenbachplatz"
+  ],
+  "Breitenbachplatz": [
+    "Rüdesheimer Platz",
+    "Podbielskiallee"
+  ],
+  "Podbielskiallee": [
+    "Breitenbachplatz",
+    "Dahlem-Dorf"
+  ],
+  "Dahlem-Dorf": [
+    "Podbielskiallee",
+    "Thielplatz"
+  ],
+  "Thielplatz": [
+    "Dahlem-Dorf",
+    "Oskar-Helene-Heim"
+  ],
+  "Oskar-Helene-Heim": [
+    "Thielplatz",
+    "Onkel Toms Hütte"
+  ],
+  "Onkel Toms Hütte": [
+    "Oskar-Helene-Heim",
+    "Krumme Lanke"
+  ],
+  "Krumme Lanke": [
+    "Onkel Toms Hütte"
+  ],
+  "Viktoria-Luise-Platz": [
+    "Nollendorfplatz",
+    "Bayerischer Platz"
+  ],
+  "Bayerischer Platz": [
+    "Viktoria-Luise-Platz",
+    "Rathaus Schöneberg",
+    "Berliner Straße",
+    "Eisenacher Straße"
+  ],
+  "Rathaus Schöneberg": [
+    "Bayerischer Platz",
+    "Innsbrucker Platz"
+  ],
+  "Innsbrucker Platz": [
+    "Rathaus Schöneberg"
+  ],
+  "Hauptbahnhof": [
+    "Gleisdreieck",
+    "Bundestag"
+  ],
+  "Bundestag": [
+    "Hauptbahnhof",
+    "Brandenburger Tor"
+  ],
+  "Brandenburger Tor": [
+    "Bundestag",
+    "Unter den Linden"
+  ],
+  "Unter den Linden": [
+    "Brandenburger Tor",
+    "Museumsinsel",
+    "Friedrichstraße",
+    "Stadtmitte"
+  ],
+  "Museumsinsel": [
+    "Unter den Linden",
+    "Rotes Rathaus"
+  ],
+  "Rotes Rathaus": [
+    "Museumsinsel",
+    "Alexanderplatz"
+  ],
+  "Schillingstraße": [
+    "Alexanderplatz",
+    "Strausberger Platz"
+  ],
+  "Strausberger Platz": [
+    "Schillingstraße",
+    "Weberwiese"
+  ],
+  "Weberwiese": [
+    "Strausberger Platz",
+    "Frankfurter Tor"
+  ],
+  "Frankfurter Tor": [
+    "Weberwiese",
+    "Samariterstraße"
+  ],
+  "Samariterstraße": [
+    "Frankfurter Tor",
+    "Frankfurter Allee"
+  ],
+  "Frankfurter Allee": [
+    "Samariterstraße",
+    "Magdalenenstraße"
+  ],
+  "Magdalenenstraße": [
+    "Frankfurter Allee",
+    "Lichtenberg"
+  ],
+  "Lichtenberg": [
+    "Magdalenenstraße",
+    "Friedrichsfelde"
+  ],
+  "Friedrichsfelde": [
+    "Lichtenberg",
+    "Tierpark"
+  ],
+  "Tierpark": [
+    "Friedrichsfelde",
+    "Biesdorf-Süd"
+  ],
+  "Biesdorf-Süd": [
+    "Tierpark",
+    "Elsterwerdaer Platz"
+  ],
+  "Elsterwerdaer Platz": [
+    "Biesdorf-Süd",
+    "Wuhletal"
+  ],
+  "Wuhletal": [
+    "Elsterwerdaer Platz",
+    "Kaulsdorf-Nord"
+  ],
+  "Kaulsdorf-Nord": [
+    "Wuhletal",
+    "Neue Grottkauer Straße"
+  ],
+  "Neue Grottkauer Straße": [
+    "Kaulsdorf-Nord",
+    "Cottbusser Platz"
+  ],
+  "Cottbusser Platz": [
+    "Neue Grottkauer Straße",
+    "Hellersdorf"
+  ],
+  "Hellersdorf": [
+    "Cottbusser Platz",
+    "Louis-Lewin-Straße"
+  ],
+  "Louis-Lewin-Straße": [
+    "Hellersdorf",
+    "Hönow"
+  ],
+  "Hönow": [
+    "Louis-Lewin-Straße"
+  ],
+  "Alt-Tegel": [
+    "Borsigwerke"
+  ],
+  "Borsigwerke": [
+    "Alt-Tegel",
+    "Holzhauser Straße"
+  ],
+  "Holzhauser Straße": [
+    "Borsigwerke",
+    "Otisstraße"
+  ],
+  "Otisstraße": [
+    "Holzhauser Straße",
+    "Scharnweberstraße"
+  ],
+  "Scharnweberstraße": [
+    "Otisstraße",
+    "Kurt-Schumacher-Platz"
+  ],
+  "Kurt-Schumacher-Platz": [
+    "Scharnweberstraße",
+    "Afrikanische Straße"
+  ],
+  "Afrikanische Straße": [
+    "Kurt-Schumacher-Platz",
+    "Rehberge"
+  ],
+  "Rehberge": [
+    "Afrikanische Straße",
+    "Seestraße"
+  ],
+  "Seestraße": [
+    "Rehberge",
+    "Leopoldplatz"
+  ],
+  "Leopoldplatz": [
+    "Seestraße",
+    "Wedding",
+    "Amrumer Straße",
+    "Nauener Platz"
+  ],
+  "Wedding": [
+    "Leopoldplatz",
+    "Reinickendorfer Straße"
+  ],
+  "Reinickendorfer Straße": [
+    "Wedding",
+    "Schwartzkopffstraße"
+  ],
+  "Schwartzkopffstraße": [
+    "Reinickendorfer Straße",
+    "Naturkundemuseum"
+  ],
+  "Naturkundemuseum": [
+    "Schwartzkopffstraße",
+    "Oranienburger Tor"
+  ],
+  "Oranienburger Tor": [
+    "Naturkundemuseum",
+    "Friedrichstraße"
+  ],
+  "Friedrichstraße": [
+    "Oranienburger Tor",
+    "Unter den Linden"
+  ],
+  "Kochstraße/Checkpoint Charlie": [
+    "Stadtmitte",
+    "Hallesches Tor"
+  ],
+  "Mehringdamm": [
+    "Hallesches Tor",
+    "Platz der Luftbrücke",
+    "Möckernbrücke",
+    "Gneisenaustraße"
+  ],
+  "Platz der Luftbrücke": [
+    "Mehringdamm",
+    "Paradestraße"
+  ],
+  "Paradestraße": [
+    "Platz der Luftbrücke",
+    "Tempelhof"
+  ],
+  "Tempelhof": [
+    "Paradestraße",
+    "Alt-Tempelhof"
+  ],
+  "Alt-Tempelhof": [
+    "Tempelhof",
+    "Kaiserin-Augusta-Straße"
+  ],
+  "Kaiserin-Augusta-Straße": [
+    "Alt-Tempelhof",
+    "Ullsteinstraße"
+  ],
+  "Ullsteinstraße": [
+    "Kaiserin-Augusta-Straße",
+    "Westphalweg"
+  ],
+  "Westphalweg": [
+    "Ullsteinstraße",
+    "Alt-Mariendorf"
+  ],
+  "Alt-Mariendorf": [
+    "Westphalweg"
+  ],
+  "Rathaus Spandau": [
+    "Altstadt Spandau"
+  ],
+  "Altstadt Spandau": [
+    "Rathaus Spandau",
+    "Zitadelle"
+  ],
+  "Zitadelle": [
+    "Altstadt Spandau",
+    "Haselhorst"
+  ],
+  "Haselhorst": [
+    "Zitadelle",
+    "Paulsternstraße"
+  ],
+  "Paulsternstraße": [
+    "Haselhorst",
+    "Rohrdamm"
+  ],
+  "Rohrdamm": [
+    "Paulsternstraße",
+    "Siemensdamm"
+  ],
+  "Siemensdamm": [
+    "Rohrdamm",
+    "Halemweg"
+  ],
+  "Halemweg": [
+    "Siemensdamm",
+    "Jakob-Kaiser-Platz"
+  ],
+  "Jakob-Kaiser-Platz": [
+    "Halemweg",
+    "Jungfernheide"
+  ],
+  "Jungfernheide": [
+    "Jakob-Kaiser-Platz",
+    "Mierendorffplatz"
+  ],
+  "Mierendorffplatz": [
+    "Jungfernheide",
+    "Richard-Wagner-Platz"
+  ],
+  "Richard-Wagner-Platz": [
+    "Mierendorffplatz",
+    "Bismarckstraße"
+  ],
+  "Wilmersdorfer Straße": [
+    "Bismarckstraße",
+    "Adenauerplatz"
+  ],
+  "Adenauerplatz": [
+    "Wilmersdorfer Straße",
+    "Konstanzer Straße"
+  ],
+  "Konstanzer Straße": [
+    "Adenauerplatz",
+    "Fehrbelliner Platz"
+  ],
+  "Blissestraße": [
+    "Fehrbelliner Platz",
+    "Berliner Straße"
+  ],
+  "Berliner Straße": [
+    "Blissestraße",
+    "Bayerischer Platz",
+    "Bundesplatz",
+    "Güntzelstraße"
+  ],
+  "Eisenacher Straße": [
+    "Bayerischer Platz",
+    "Kleistpark"
+  ],
+  "Kleistpark": [
+    "Eisenacher Straße",
+    "Yorckstraße"
+  ],
+  "Yorckstraße": [
+    "Kleistpark",
+    "Möckernbrücke"
+  ],
+  "Gneisenaustraße": [
+    "Mehringdamm",
+    "Südstern"
+  ],
+  "Südstern": [
+    "Gneisenaustraße",
+    "Hermannplatz"
+  ],
+  "Hermannplatz": [
+    "Südstern",
+    "Rathaus Neukölln",
+    "Schönleinstraße",
+    "Boddinstraße"
+  ],
+  "Rathaus Neukölln": [
+    "Hermannplatz",
+    "Karl-Marx-Straße"
+  ],
+  "Karl-Marx-Straße": [
+    "Rathaus Neukölln",
+    "Neukölln"
+  ],
+  "Neukölln": [
+    "Karl-Marx-Straße",
+    "Grenzallee"
+  ],
+  "Grenzallee": [
+    "Neukölln",
+    "Blaschkoallee"
+  ],
+  "Blaschkoallee": [
+    "Grenzallee",
+    "Parchimer Allee"
+  ],
+  "Parchimer Allee": [
+    "Blaschkoallee",
+    "Britz-Süd"
+  ],
+  "Britz-Süd": [
+    "Parchimer Allee",
+    "Johannisthaler Chaussee"
+  ],
+  "Johannisthaler Chaussee": [
+    "Britz-Süd",
+    "Lipschitzallee"
+  ],
+  "Lipschitzallee": [
+    "Johannisthaler Chaussee",
+    "Wutzkyallee"
+  ],
+  "Wutzkyallee": [
+    "Lipschitzallee",
+    "Zwickauer Damm"
+  ],
+  "Zwickauer Damm": [
+    "Wutzkyallee",
+    "Rudow"
+  ],
+  "Rudow": [
+    "Zwickauer Damm"
+  ],
+  "Wittenau": [
+    "Rathaus Reinickendorf"
+  ],
+  "Rathaus Reinickendorf": [
+    "Wittenau",
+    "Karl-Bonhoeffer-Nervenklinik"
+  ],
+  "Karl-Bonhoeffer-Nervenklinik": [
+    "Rathaus Reinickendorf",
+    "Lindauer Allee"
+  ],
+  "Lindauer Allee": [
+    "Karl-Bonhoeffer-Nervenklinik",
+    "Paracelsus-Bad"
+  ],
+  "Paracelsus-Bad": [
+    "Lindauer Allee",
+    "Residenzstraße"
+  ],
+  "Residenzstraße": [
+    "Paracelsus-Bad",
+    "Franz-Neumann-Platz"
+  ],
+  "Franz-Neumann-Platz": [
+    "Residenzstraße",
+    "Osloer Straße"
+  ],
+  "Osloer Straße": [
+    "Franz-Neumann-Platz",
+    "Pankstraße",
+    "Nauener Platz"
+  ],
+  "Pankstraße": [
+    "Osloer Straße",
+    "Gesundbrunnen"
+  ],
+  "Gesundbrunnen": [
+    "Pankstraße",
+    "Voltastraße"
+  ],
+  "Voltastraße": [
+    "Gesundbrunnen",
+    "Bernauer Straße"
+  ],
+  "Bernauer Straße": [
+    "Voltastraße",
+    "Rosenthaler Platz"
+  ],
+  "Rosenthaler Platz": [
+    "Bernauer Straße",
+    "Weinmeisterstraße"
+  ],
+  "Weinmeisterstraße": [
+    "Rosenthaler Platz",
+    "Alexanderplatz"
+  ],
+  "Jannowitzbrücke": [
+    "Alexanderplatz",
+    "Heinrich-Heine-Straße"
+  ],
+  "Heinrich-Heine-Straße": [
+    "Jannowitzbrücke",
+    "Moritzplatz"
+  ],
+  "Moritzplatz": [
+    "Heinrich-Heine-Straße",
+    "Kottbusser Tor"
+  ],
+  "Schönleinstraße": [
+    "Kottbusser Tor",
+    "Hermannplatz"
+  ],
+  "Boddinstraße": [
+    "Hermannplatz",
+    "Leinestraße"
+  ],
+  "Leinestraße": [
+    "Boddinstraße",
+    "Hermannstraße"
+  ],
+  "Hermannstraße": [
+    "Leinestraße"
+  ],
+  "Rathaus Steglitz": [
+    "Schloßstraße"
+  ],
+  "Schloßstraße": [
+    "Rathaus Steglitz",
+    "Walter-Schreiber-Platz"
+  ],
+  "Walter-Schreiber-Platz": [
+    "Schloßstraße",
+    "Friedrich-Wilhelm-Platz"
+  ],
+  "Friedrich-Wilhelm-Platz": [
+    "Walter-Schreiber-Platz",
+    "Bundesplatz"
+  ],
+  "Bundesplatz": [
+    "Friedrich-Wilhelm-Platz",
+    "Berliner Straße"
+  ],
+  "Güntzelstraße": [
+    "Berliner Straße",
+    "Spichernstraße"
+  ],
+  "Hansaplatz": [
+    "Zoologischer Garten",
+    "Turmstraße"
+  ],
+  "Turmstraße": [
+    "Hansaplatz",
+    "Birkenstraße"
+  ],
+  "Birkenstraße": [
+    "Turmstraße",
+    "Westhafen"
+  ],
+  "Westhafen": [
+    "Birkenstraße",
+    "Amrumer Straße"
+  ],
+  "Amrumer Straße": [
+    "Westhafen",
+    "Leopoldplatz"
+  ],
+  "Nauener Platz": [
+    "Leopoldplatz",
+    "Osloer Straße"
+  ]
+}

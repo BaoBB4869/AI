@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berlin U-Bahn Route Finder</title>
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+    
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    
+    <!-- Leaflet Polyline Decorator -->
+    <script src="https://unpkg.com/leaflet-polylinedecorator@1.6.0/dist/leaflet.polylineDecorator.js"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- User Menu (góc phải trên) -->
+    <div class="user-menu">
+        <button class="user-menu-btn" id="user-menu-btn" onclick="toggleUserMenu()">
+            <span class="user-icon">👤</span>
+            <span class="user-name" id="user-name-display">User</span>
+            <span class="dropdown-arrow">▼</span>
+        </button>
+        
+        <div class="user-dropdown" id="user-dropdown">
+            <div class="user-dropdown-header">
+                <div class="user-avatar">👤</div>
+                <div class="user-info-dropdown">
+                    <div class="user-fullname" id="user-fullname">User</div>
+                    <div class="user-role-badge" id="user-role-badge">User</div>
+                </div>
+            </div>
+            
+            <div class="user-dropdown-divider"></div>
+            
+            <div class="user-dropdown-menu">
+                <a href="admin.html" class="user-dropdown-item" id="admin-link" style="display: none;">
+                    <span>👑</span>
+                    <span>Admin Panel</span>
+                </a>
+                <button class="user-dropdown-item" onclick="logout()">
+                    <span>🚪</span>
+                    <span>Đăng xuất</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Panel tìm kiếm -->
+    <div class="search-panel">
+        <div class="panel-header">
+            <div style="flex: 1;">
+                <h2 class="panel-title">🚇 Berlin U-Bahn</h2>
+                <p class="panel-subtitle">176 ga tàu điện ngầm</p>
+            </div>
+        </div>
+        
+        <div class="search-box">
+            <div class="input-group">
+                <label for="start">📍 Điểm bắt đầu (địa điểm bất kỳ)</label>
+                <input 
+                    id="start" 
+                    type="text"
+                    placeholder="VD: Brandenburg Gate, Berliner Dom, Alexanderplatz..."
+                    autocomplete="off"
+                >
+                <div class="suggestions-hint">
+                    💡 Nhập bất kỳ: tên ga, địa danh, khách sạn, nhà hàng...
+                </div>
+            </div>
+            
+            <div class="input-group">
+                <label for="end">🎯 Điểm đến (địa điểm bất kỳ)</label>
+                <input 
+                    id="end" 
+                    type="text"
+                    placeholder="VD: Zoologischer Garten, Reichstag, Potsdamer Platz..."
+                    autocomplete="off"
+                >
+                <div class="suggestions-hint">
+                    💡 Hệ thống sẽ tự động tìm ga gần nhất
+                </div>
+            </div>
+            
+            <button class="search-btn" onclick="searchRoute()">
+                <span class="btn-text">Tìm đường</span>
+                <span class="btn-icon">→</span>
+            </button>
+        </div>
+
+        <!-- Kết quả tìm kiếm -->
+        <div id="routes"></div>
+    </div>
+
+    <!-- Bản đồ -->
+    <div id="map"></div>
+
+    <!-- Loading overlay -->
+    <div id="loading" class="loading-overlay" style="display: none;">
+        <div class="loading-spinner"></div>
+        <p>Đang tìm đường...</p>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
